@@ -75,7 +75,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
                 android:fontFamily="monospace"
-                android:text="± 2 °C   ·   50 % HR ± 10"
+                android:text="± 2 °C   ·   30 % HR ± 10"
                 android:textColor="@color/acento_claro"
                 android:textSize="13sp" />
 
